@@ -114,7 +114,7 @@ public class Player : Sprite
 
         spriteState.Clear();
 
-
+            
         Stand();
 
     }
@@ -2484,7 +2484,7 @@ public class Player : Sprite
         spriteState.Add(Enumeration.State.pickupsword);
         sprite.PlayAnimation(spriteSequence, spriteState.Value());
         Sword = true;
-        ((SoundEffect)Maze.dContentRes[PrinceOfPersiaGame.CONFIG_SOUNDS + "presentation".ToUpper()]).Play();
+        ((SoundEffect)Maze.dContentRes[PrinceOfPersiaGame.CONFIG_SOUNDS + "sword moving".ToUpper()]).Play();
     }
 
     public void DrinkPotion()
@@ -2500,7 +2500,7 @@ public class Player : Sprite
         sprite.PlayAnimation(spriteSequence, spriteState.Value());
         this.LivePoints += 1;
         this.Energy = this.LivePoints;
-        ((SoundEffect)Maze.dContentRes[PrinceOfPersiaGame.CONFIG_SOUNDS + "presentation".ToUpper()]).Play();
+        ((SoundEffect)Maze.dContentRes[PrinceOfPersiaGame.CONFIG_SOUNDS + "potion2".ToUpper()]).Play();
     }
 
     public void Advance()

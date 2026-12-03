@@ -27,6 +27,8 @@ namespace PrinceGame
             {
                 case Enumeration.State.freefall:
                     return Enumeration.State.crouch;
+                case Enumeration.State.fallhang:
+                    return Enumeration.State.hangfall;
                 default:
                     return Enumeration.State.stand;
             }
