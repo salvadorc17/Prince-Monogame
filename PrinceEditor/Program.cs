@@ -7,7 +7,6 @@ namespace PrinceEditor
 {
     static class Program
     {
-        private string OS;
         /// <summary>
         /// The main entry point for the application.
         /// </summary>
@@ -17,8 +16,12 @@ namespace PrinceEditor
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
             Application.Run(new Form1());
+            string System;
+            OperatingSystem os = Environment.OSVersion;
+            PlatformID pid = os.Platform;
 
-            OS = Environment.OSVersion.Platform.ToString();
+            bool linux = pid == PlatformID.Unix;
+            if (linux) System = "usr";
             
         }
     }
